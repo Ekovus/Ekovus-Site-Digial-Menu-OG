@@ -1,0 +1,13 @@
+version: 1
+frontend:
+  phases:
+    build:
+      commands:
+        - mkdir -p dist
+        - cp template/index.html dist/index.html
+        - cp -R css dist/css
+        - cp -R img dist/img
+  artifacts:
+    baseDirectory: dist
+    files:
+      - '**/*'
